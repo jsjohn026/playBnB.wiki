@@ -96,4 +96,4 @@ Database Schema
 
 -   belongs to a listing
 -   belongs to a guest
--   num_guests can't be more than spots.max_guests
+-   num_guests can't be more than listings.max_guests
