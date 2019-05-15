@@ -10,18 +10,19 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 
 -   Users can sign up, sign in, log out
 -   Users can use a demo login to try the site
--   Users can't use certain features without logging in (hosting properties & posting reviews)
+-   Users can't use certain features without logging in (booking & posting reviews)
 
 ### 3\. Listings (05/24/2019, 2 days)
 
--   Logged in users can create bookings
 -   Users can view listings
--   Logged in users can edit existing bookings
+-   The rating and review is displayed for each listing
 
 ### 4\. Bookings (05/28/2019, 2 days)
 
--   Logged in users can book listings and review listings after their stay
--   The rating and review is displayed for each booking/listing
+-   Logged in users can create bookings
+-   Logged in users can review listings after their stay
+-   The details are displayed for each booking
+-   Logged in users can edit existing bookings
 
 ### 5\. Dashboard and Profile (05/29/2019, 1 day)
 
@@ -34,11 +35,3 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 -   Users can see locations on Google Maps on search
 
 ### 7\. Production README (05/31/2019, 0.5 days)
-
-AirBnB
-Spots
-Bookings
-Spots search (by location & availability) & Google Maps on search
-Reviews
-Bonus: Messaging
-Bonus: User/host profiles
