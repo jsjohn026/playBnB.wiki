@@ -1,5 +1,5 @@
 Welcome to the playBnB wiki!
-* MVP List
+* [MVP List](https://github.com/jsjohn026/playBnB/wiki/mvp-list)
 * Schema
 * Sample State
 * Front End routes and components
