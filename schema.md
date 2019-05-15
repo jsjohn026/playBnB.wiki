@@ -1,4 +1,9 @@
 schema stuff
+Database Schema
+===============
+
+[](https://github.com/appacademy/bluebird/wiki/schema#users)`users`
+-------------------------------------------------------------------
 
 | column name | data type | details |
 | :-- | :-: | :-- |
@@ -9,3 +14,9 @@ schema stuff
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+-   index on `username, unique: true`
+-   index on `session_token, unique: true`
+
+[](https://github.com/appacademy/bluebird/wiki/schema#chirps)`c`
+----------------------------------------------------------------
