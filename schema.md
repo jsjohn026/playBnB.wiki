@@ -1,7 +1,7 @@
 Database Schema
 ===============
 
-[](https://github.com/appacademy/bluebird/wiki/schema#users)`users`
+`users`
 -------------------------------------------------------------------
 
 | column name | data type | details |
