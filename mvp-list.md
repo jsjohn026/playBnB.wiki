@@ -4,7 +4,7 @@ MVP List
 
 Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
-### [](https://github.com/appacademy/bluebird/wiki/mvp-list#1-hosting-on-heroku-04032018)1\. Hosting on Heroku (04/03/2018)
+### \. Hosting on Heroku (04/03/2018)
 
 ### [](https://github.com/appacademy/bluebird/wiki/mvp-list#2-new-account-creation-login-and-guestdemo-login-04042018-2-days)2\. New account creation, login, and guest/demo login (04/04/2018, 2 days)
 
