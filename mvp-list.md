@@ -18,21 +18,21 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 -   Users can view a list chirps
 -   Logged in users can edit existing chirps
 
-### 4\. Likes (04/10/2019, 2 days)
+### 4\. Likes (05/28/2019, 2 days)
 
 -   Logged in users can 'like' chirps
 -   The like count is displayed for each chirp
 
-### 5\. Dashboard and Profile (04/11/2019, 1 day)
+### 5\. Dashboard and Profile (05/29/2019, 1 day)
 
 -   Users have a private dashboard of other user's chirps
 -   Users have a public profile of their own chirps
 
-### 6\. Search Users (04/12/2019, 1 day)
+### 6\. Search Users (05/30/2019, 1 day)
 
 -   Users can search for other users through text to see that user's profile
 
-### 7\. Production README (04/13/2019, 0.5 days)
+### 7\. Production README (05/31/2019, 0.5 days)
 
 AirBnB
 Spots
