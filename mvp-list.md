@@ -27,7 +27,7 @@ PlayBnB, an AirBnb clone, is an application that allows users to book a publicly
 ### 5\. Dashboard and Profile (05/29/2019, 1 day)
 
 -   Users have a private dashboard of prior and upcoming bookings (trips)
--   Users have a public profile of host reviews from their stays and listings they host. 
+-   Users have a public profile of host reviews from prior stays. 
 
 ### 6\. Search Listings (05/30/2019, 1 day)
 
