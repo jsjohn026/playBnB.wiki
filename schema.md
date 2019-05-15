@@ -59,17 +59,20 @@ Database Schema
 `reviews`
 -------------------------------------------------------------------
 
-| column name | data type | details |
-| :-- | :-: | :-- |
+| Column Name | Data type | Details |
+| --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
-| `chirp_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+| `author_id` | integer | not null, indexed |
+| `listing_id` | integer | not null, indexed |
+| `body` | text | not null |
+| `rating` | integer | not null |
+| `created_at` | string | not null |
+| `updated_at` | string | not null |
 
--   `user_id` references `users`
--   `chirp_id` references `chirps`
--   index on `[:chirp_id, :user_id], unique: true`
--   index on `:user_id, unique: true`
+* * * * *
 
-// We don't need a separate index for `chirp_id` because the first index adds it for us.
+-   index on author_id
+-   index on listing_id
+-   belongs to a listing
+-   belongs to an author(user)
+-   timestamps show how long ago the review was posted
