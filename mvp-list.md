@@ -31,7 +31,7 @@ PlayBnB, an AirBnb clone, is an application that allows users to book a publicly
 
 ### 6\. Search Listings (05/30/2019, 1 day)
 
--   Users can search for listings through text by location and availability to see listings in an area
+-   Users can search for listings by location and availability
 -   Users can see locations on Google Maps on search
 
 ### 7\. Production README (05/31/2019, 0.5 days)
