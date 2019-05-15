@@ -76,3 +76,24 @@ Database Schema
 -   belongs to a listing
 -   belongs to an author(user)
 -   timestamps show how long ago the review was posted
+
+
+`bookings`
+-------------------------------------------------------------------
+
+| Column Name | Data type | Details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `guest_id` | integer | not null, indexed, unique |
+| `listing_id` | integer | not null, indexed |
+| `checkin_date` | date | not null |
+| `checkout_date` | date | not null |
+| `num_guests` | date | not null |
+| `created_at` | string | not null |
+| `updated_at` | string | not null |
+
+* * * * *
+
+-   belongs to a listing
+-   belongs to a guest
+-   num_guests can't be more than spots.max_guests
