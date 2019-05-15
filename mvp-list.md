@@ -33,3 +33,11 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 -   Users can search for other users through text to see that user's profile
 
 ### [](https://github.com/appacademy/bluebird/wiki/mvp-list#7-production-readme-04132018-05-days)7\. Production README (04/13/2018, 0.5 days)
+
+AirBnB
+Spots
+Bookings
+Spots search (by location & availability) & Google Maps on search
+Reviews
+Bonus: Messaging
+Bonus: User/host profiles
