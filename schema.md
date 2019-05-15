@@ -17,7 +17,6 @@ Database Schema
 
 -   index on `email, unique: true`
 -   index on `session_token, unique: true`
-
 users can be hosts also
 
 `listings`
