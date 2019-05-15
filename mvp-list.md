@@ -10,13 +10,13 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 
 -   Users can sign up, sign in, log out
 -   Users can use a demo login to try the site
--   Users can't use certain features without logging in (creating chirps & likes)
+-   Users can't use certain features without logging in (hosting properties & posting reviews)
 
-### 3\. Chirps (05/24/2019, 2 days)
+### 3\. Listings & Bookings (05/24/2019, 2 days)
 
--   Logged in users can create chirps
--   Users can view a list chirps
--   Logged in users can edit existing chirps
+-   Logged in users can create bookings
+-   Users can view listings
+-   Logged in users can edit existing bookings
 
 ### 4\. Likes (05/28/2019, 2 days)
 
