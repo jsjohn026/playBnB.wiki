@@ -21,10 +21,6 @@ Database Schema
 `listings`
 ---------------------------------------------------------------------
 
-`\
-listings`
-------------
-
 | Column Name | Data type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
