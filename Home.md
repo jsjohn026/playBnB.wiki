@@ -4,4 +4,3 @@ Welcome to the playBnB wiki!
 * Sample State
 * Front End routes and components
 * Back End routes
-
