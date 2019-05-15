@@ -2,7 +2,7 @@
 MVP List
 ==========
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+PlayBnB, an AirBnb clone, is an application that allows users to book a publicly listed home for rental and share reviews that can be viewed by other users.
 
 ### 1\. Hosting on Heroku (05/21/2019)
 
