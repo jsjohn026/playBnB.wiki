@@ -21,16 +21,44 @@ Database Schema
 `listings`
 ---------------------------------------------------------------------
 
-| column name | data type | details |
-| :-- | :-: | :-- |
-| `id` | integer | not null, primary key |
-| `body` | string | not null |
-| `author_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+`\
+listings`
+------------
 
--   `author_id` references `users`
--   index on `author_id`
+| Column Name | Data type | Details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `name` | string | not null |
+| `host_id` | string | not null, indexed |
+| `description` | text | not null |
+| `price` | integer | not null |
+| `num_bedrooms` | integer | not null |
+| `max_guests` | integer | not null |
+| `num_beds` | integer | not null |
+| `num_bathrooms` | float | not null |
+| `kitchen` | boolean | not null, default: false |
+| `heating` | boolean | not null, default: false |
+| `wifi` | boolean | not null, default: false |
+| `pets` | boolean | not null, default: false |
+| `parking` | boolean | not null, default: false |
+| `tv` | boolean | not null, default: false |
+| `street_address` | string | not null |
+| `city` | string | not null, indexed |
+| `zip_code` | string | not null, indexed |
+| `country` | string | not null, indexed |
+| `lat` | decimal | not null |
+| `lng` | decimal | not null |
+| `created_at` | string | not null |
+| `updated_at` | string | not null |
+
+* * * * *
+
+-   index on user_id, unique: true
+-   index on city, zip_code, country
+-   a listing belongs_to a host
+-   a listing has many bookings
+-   has unavailable_dates through bookings
+-   has an average_rating through reviews
 
 `reviews`
 -------------------------------------------------------------------
