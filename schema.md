@@ -18,7 +18,7 @@ Database Schema
 -   index on `email, unique: true`
 -   index on `session_token, unique: true`
 
-[](https://github.com/appacademy/bluebird/wiki/schema#chirps)`chirps`
+`listings`
 ---------------------------------------------------------------------
 
 | column name | data type | details |
@@ -32,7 +32,7 @@ Database Schema
 -   `author_id` references `users`
 -   index on `author_id`
 
-[](https://github.com/appacademy/bluebird/wiki/schema#likes)`likes`
+`reviews`
 -------------------------------------------------------------------
 
 | column name | data type | details |
