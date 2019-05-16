@@ -4,53 +4,53 @@
     users: {
       1: {
         id: 1,
-        email: "awesomeemail@email.com",
-        firstName: "Bob",
-        lastName: "Builder"
+        email: "beyonce@beyonce.com",
+        firstName: "Beyonce",
+        lastName: "Isawesome"
       }
     },
     listings: {
       1: {
         id: 1,
         userId: 1,
-        name: "Best spot in the bay!",
-        description: "Cozy home in the sunset district of San Francisco.",
-        price: 79,
-        numBedrooms: 4,
+        name: "Breezy treetop perch",
+        description: "Hilltop treehouse with gorgeous views in San Francisco Marina district.",
+        price: 93,
+        numBedrooms: 3,
         maxGuests: 5,
-        numBeds: 4,
-        numBathrooms: 2.5,
+        numBeds: 3,
+        numBathrooms: 2,
         kitchen: true,
         heating: true,
         wifi: true,
-        pets: false,
-        parking: false,
+        pets: true,
+        parking: true,
         tv: true,
-        streetAddress: "1234 5th Street",
+        streetAddress: "4385 Lombard Street",
         city: "San Francisco",
         zipCode: "90041",
-        lat: 37.775785,
-        lng: -122.445979
+        lat: 37.775325,
+        lng: -122.459472
       }
     },
     reviews: {
       1: {
         id: 1,
-        userId: 1,
-        spotId: 1,
-        body: "Best place ever!",
+        authorId: 1,
+        bookingId: 1,
+        body: "Super high up in the sky!",
         rating: 5,
-        createdAt: "2018-12-05"
+        createdAt: "2019-03-08"
       }
     },
     bookings: {
       1: {
         id: 1,
-        userId: 1,
-        spotId: 1,
-        checkInDate: 2018-12-05,
-        checkOutDate: 2018-12-10,
-        numGuests: 4
+        guestId: 1,
+        listingId: 1,
+        checkInDate: 2019-03-02,
+        checkOutDate: 2019-03-06,
+        numGuests: 2
       }
     }
   },
