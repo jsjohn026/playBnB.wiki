@@ -14,7 +14,7 @@
         id: 1,
         userId: 1,
         name: "Breezy treetop perch",
-        description: "Hilltop treehouse with gorgeous views in San Francisco Marina district.",
+        description: "Hilltop treehouse with gorgeous views in Marina district.",
         price: 93,
         numBedrooms: 3,
         maxGuests: 5,
