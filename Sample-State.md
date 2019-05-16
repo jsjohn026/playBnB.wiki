@@ -24,7 +24,7 @@
         heating: true,
         wifi: true,
         pets: true,
-        parking: true,
+        parking: false,
         tv: true,
         streetAddress: "4385 Lombard Street",
         city: "San Francisco",
