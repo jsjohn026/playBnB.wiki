@@ -50,7 +50,7 @@ Database Schema
 
 * * * * *
 
--   index on user_id, unique: true
+-   index on user_id
 -   index on city, zip_code, country
 -   a listing belongs_to a host
 -   a listing has many bookings
@@ -85,7 +85,7 @@ Database Schema
 | Column Name | Data type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `guest_id` | integer | not null, indexed, unique |
+| `guest_id` | integer | not null, indexed |
 | `listing_id` | integer | not null, indexed |
 | `checkin_date` | date | not null |
 | `checkout_date` | date | not null |
