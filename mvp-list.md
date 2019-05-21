@@ -43,7 +43,16 @@ PlayBnB, an AirBnb clone, is an application that allows users to book a publicly
 -   Users have a private dashboard of prior and upcoming bookings (trips)
 -   Users have a public profile of host reviews from prior stays. 
 
-### BONUS/OPTIONAL: Dashboard and Profile
+### BONUS/OPTIONAL: 
+
+Messaging
+
+-   Users can send and receive messages that update in real time
+-   Users can see when messages are read or unread
+-   Users can opt to receive email notifications when they've received messages on the platform
+-   Users can receive email notifications that they're booking is confirmed or denied
+
+Dashboard and Profile
 
 -   Users have a private dashboard of prior and upcoming bookings (trips)
 -   Users have a public profile of host reviews from prior stays. 
