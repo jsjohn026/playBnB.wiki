@@ -8,11 +8,7 @@
 ### Routes and Rendered Components:
 - `/`
   - `Home`
-
-- `/login`
   - `SessionForm`
-
-- `/signup`
   - `CreateUserForm`
 
 - `/listings`
