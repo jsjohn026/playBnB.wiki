@@ -22,5 +22,5 @@
 ### `reviews`
 - `GET /api/listings/:listing_id/reviews` - receive all reviews for a listing
 - `POST /api/listings/:listing_id/reviews` - create a review for a listing
-- `PATCH /api/listings/:listing_id/reviews/:review_id` - edit a review (bonus)
-- `DELETE /api/listings/:listing_id/reviews/:review_id` - delete a review (bonus)
+- `PATCH /api/reviews/:review_id` - edit a review (bonus)
+- `DELETE /api/reviews/:review_id` - delete a review (bonus)
