@@ -20,19 +20,11 @@
         price: 93,
         numBedrooms: 3,
         maxGuests: 5,
-        numBeds: 3,
-        numBathrooms: 2,
-        kitchen: true,
-        heating: true,
-        wifi: true,
-        pets: true,
-        parking: false,
-        tv: true,
         streetAddress: "4385 Lombard Street",
         city: "San Francisco",
         zipCode: "90041",
-        lat: 37.775325,
-        lng: -122.459472
+        reviewIds: [1],
+        avgRating: 5, 
       }
     },
     reviews: {
