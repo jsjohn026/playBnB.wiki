@@ -6,7 +6,9 @@
         id: 1,
         email: "beyonce@beyonce.com",
         firstName: "Beyonce",
-        lastName: "Isawesome"
+        lastName: "Isawesome", 
+        listingsIds: [1], 
+        bookingsIds: [1]
       }
     },
     listings: {
@@ -59,8 +61,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    bookingsForm: ["Start date is required"]
-    bookingsForm: ["End date is required"]
+    bookingsFormStart: ["Start date is required"]
+    bookingsFormEnd: ["End date is required"]
   },
   session: { currentUserId: 1 }
 }
