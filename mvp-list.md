@@ -15,18 +15,20 @@ PlayBnB, an AirBnb clone, is an application that allows users to book a publicly
 ### 3\. Listings (05/24/2019, 2 days)
 
 -   Users can view listings
--   The rating and review is displayed for each listing
+-   Users should be able to create a new listing and upload pictures for that listing
+-   The rating is displayed for each listing
 
 ### 4\. Bookings (05/28/2019, 2 days)
 
--   Logged in users can create bookings
--   Logged in users can review listings after their stay
 -   The details are displayed for each booking
+-   Logged in users can request to book a listing. 
+-   The owner of the listing can then approve or disapprove the listing
 -   Logged in users can edit existing bookings
 
-### 5\. Dashboard and Profile (05/29/2019, 1 day)
+### 5\. Reviews (05/29/2019, 1 day)
 
--   Users have a private dashboard of prior and upcoming bookings (trips)
+-   The reviews are displayed for each listing
+-   Logged in users can review listings after their stay
 -   Users have a public profile of host reviews from prior stays. 
 
 ### 6\. Search Listings (05/30/2019, 1 day)
@@ -35,3 +37,9 @@ PlayBnB, an AirBnb clone, is an application that allows users to book a publicly
 -   Users can see locations on Google Maps on search
 
 ### 7\. Production README (05/31/2019, 0.5 days)
+
+
+### BONUS: Dashboard and Profile
+
+-   Users have a private dashboard of prior and upcoming bookings (trips)
+-   Users have a public profile of host reviews from prior stays. 
