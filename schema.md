@@ -31,20 +31,9 @@ Database Schema
 | `price` | integer | not null |
 | `num_bedrooms` | integer | not null |
 | `max_guests` | integer | not null |
-| `num_beds` | integer | not null |
-| `num_bathrooms` | float | not null |
-| `kitchen` | boolean | not null, default: false |
-| `heating` | boolean | not null, default: false |
-| `wifi` | boolean | not null, default: false |
-| `pets` | boolean | not null, default: false |
-| `parking` | boolean | not null, default: false |
-| `tv` | boolean | not null, default: false |
 | `street_address` | string | not null |
 | `city` | string | not null, indexed |
 | `zip_code` | string | not null, indexed |
-| `country` | string | not null, indexed |
-| `lat` | decimal | not null |
-| `lng` | decimal | not null |
 | `created_at` | string | not null |
 | `updated_at` | string | not null |
 
