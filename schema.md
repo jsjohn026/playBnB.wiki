@@ -100,19 +100,3 @@ Database Schema
 -   num_guests can't be more than listings.max_guests
 
 * * * * *
-
--   TBD: hosts
-
-`hosts`
--------------------------------------------------------------------
-
-| Column Name | Data type | Details |
-| --- | --- | --- |
-| `id` | integer | not null, primary key |
-| `listing_id` | integer | not null, indexed
-| `created_at` | string | not null |
-| `updated_at` | string | not null |
-
-* * * * *
-
--   has many listings
